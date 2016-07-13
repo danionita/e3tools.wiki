@@ -20,6 +20,6 @@ The ranked list of generated sub-ideal models can be viewed as textual descripti
 
 The financial results of the ideal models or any of the sub-ideal modes can also be visualized as a 2D plot with the desiered usage indicator on the X-axis and financial result on the Y-axis
 
-Both kinds of representations can be used by marketers and product managers without having to learn \emph{e3value} or \emph{e3fraud}.
+Both kinds of representations can be used by marketers and product managers without having to learn e3value or e3fraudo. 
 The results can be used to quantitatively asses the impact of the risk (in terms of loss for the ToA), the likelihood of the risk (in terms of gain for secondary actors) as well as the evolution of these factors across a given usage range. 
 The user may select which usage indicator to be represented on the X-axis, as well as its range.
