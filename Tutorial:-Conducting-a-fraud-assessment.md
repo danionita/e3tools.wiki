@@ -17,7 +17,7 @@ e3value models can be used to estimate whether a business model can be profitabl
 After the business model is fully understood, the next step is assess the risk(s) that not all actors behave as expected.
 
 
-** Step 2: Generate and compare fraud scenarios
+## Step 2: Generate and compare fraud scenarios
 Clicking the "Fraud Generation" button in the Tools menu will open up a new window and automatically load the current model as a basis for fraud assessment. The fraud assessment module is able to generate potential fraud scenarios based on this model and some fraud generation settings:
 * The main actor represents the actor in the model whose point of view we are taking (I. E. The only trusted actor), also called the Target of Assessment or ToA. Selecting the main actor is needed to define the concept of hidden transactions, introduced below, and to assist with ranking the possible fraud models according to the potential loss for the ToA (further described in Section 2.3). In Figure 2, “Provider A” is the ToA.
 * A need to be parameterized.  This is the need whose occurence range will be used on the x-axis of the profitability charts. Furthermore, the average gain or loss across this range is used as the basis for sorting on gain or loss.
@@ -35,5 +35,6 @@ Clicking on a scenario in the list will display it'should respective profitabili
 * Value transfers which do not take place and are marked using dashed lines. In the highest rated fraud scenarios of the flat rate example, the “Subscription Fee” transfer does not take place.
 * Hidden transfers occurring between secondary actors, not involving the ToA and are marked using dotted lines. In the highest rated fraud scenario of thebflat-rate example, a “Revenue Share” is being paid out by Provider B to User A for each call received. 
 * Actors might collude, which means that they pool their budgets. This is represented using red highlighting.  In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
+The results can be used to quantitatively asses and compare the impact of the risk (in terms of loss for the ToA), the likelihood of the risk (in terms of gain for secondary actors) as well as the evolution of these factors across a given usage range. 
 
 Double-clicking the preview of the fraudience scenario's value model will open it in the editor. Here, the fraud value models of fraud scenarios can be customized. A value model of a fraud can also be created from scratch, by selecting the "switch to e3fraud model" in the Model menu. This is useful for analysing more complex fraud scenarios, evaluating the financial impact of mitigation or countermeasures and conducting sensitivity analyses.
