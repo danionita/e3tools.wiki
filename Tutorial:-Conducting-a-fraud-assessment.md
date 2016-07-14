@@ -17,7 +17,7 @@ e3value models can be used to estimate whether a business model can be profitabl
 After the business model is fully understood, the next step is assess the risk(s) that not all actors behave as expected.
 
 
-Step 2: Generate and compare fraud scenarios
+** Step 2: Generate and compare fraud scenarios
 Clicking the "Fraud Generation" button in the Tools menu will open up a new window and automatically load the current model as a basis for fraud assessment. The fraud assessment module is able to generate potential fraud scenarios based on this model and some fraud generation settings:
 * The main actor represents the actor in the model whose point of view we are taking (I. E. The only trusted actor), also called the Target of Assessment or ToA. Selecting the main actor is needed to define the concept of hidden transactions, introduced below, and to assist with ranking the possible fraud models according to the potential loss for the ToA (further described in Section 2.3). In Figure 2, “Provider A” is the ToA.
 * A need to be parameterized.  This is the need whose occurence range will be used on the x-axis of the profitability charts. Furthermore, the average gain or loss across this range is used as the basis for sorting on gain or loss.
@@ -25,4 +25,6 @@ Clicking the "Fraud Generation" button in the Tools menu will open up a new wind
 
 For this tutorial, launch the fraud generation module while having the "flat-rate" example open. Select "Provider A" as the main actor and the "Call" as the need to be parameterized. In the occurence range fields enter the estimated number of calls per month, e.g. 1-500. Finally, press the Generate button. 
 
-A list of sub-ideal scenarios appear in the center of the window. These scenarios are combinations of potentially fraudulent deviations: hidden transactions, non-occurring transactions and collusions. A sub-ideal model may contain any number of hidden transactions and non-occurring transactions but only one collusion. The number of actors colluding is configurable. For more details on how scenarios are generated refer to the [in-depth description of the e3fraud module](
+A list of sub-ideal scenarios appear in the center of the window. These scenarios are combinations of potentially fraudulent deviations: hidden transactions, non-occurring transactions and collusions. A sub-ideal model may contain any number of hidden transactions and non-occurring transactions but only one collusion. The number of actors colluding is configurable. For more details on how scenarios are generated refer to the [in-depth description of the e3fraud module](https://github.com/danionita/e3tools/wiki/e3fraud-in-depth).
+
+The list is sorted based on the settings in the right 
