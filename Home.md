@@ -1,11 +1,11 @@
 ## Welcome to the e3tools wiki!
 
 e3tools is a merger between two existing projects:
-* The [e3editor](http://e3value.few.vu.nl/tools/index.php) tool is used to construct and evaluate value models of networked business models. It allows users to:
+* The [e3editor](http://e3value.few.vu.nl/tools/index.php) tool used to construct and evaluate value models of networked business models. It allows users to:
  1. Represent networked business models in terms of end users and enterprises, as well as the things of economic value they exchange with each other.
  1. Assign economic value to the things exchanged, set pricing models, the number of customer needs, the actors involved and required investments.
  1. Calculate the net value flow in the networked business model for all actors involved, evaluate changes in participating actors, and increase of prices.
-* The [e3fraud](http://https://github.com/danionita/e3fraud) tool generates, quantifies and ranks fraud scenarios applicable to a networked business model. It allows users to:
+* The [e3fraud](http://https://github.com/danionita/e3fraud) tool which generates, quantifies and ranks fraud scenarios applicable to a networked business model. It allows users to:
  1.  Generate possible fraudulent variations of a given e3value model, in terms of (1) transactions that might not occur as agreed, (2) transactions that were not expected to occur and (3) collusion, where two or more actors thought to be independent act together against the interests of the provider. 
  1. Orders these fraud scenarios based on gain for potential fraudsters or impact for the service/product provider.
  1. Visualize the financial effects of fraud scenarios across a given range of occurrence rates.
