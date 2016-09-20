@@ -1,4 +1,4 @@
-The fraud generation module can be access from the Model menu or by clicking the respective icon on the toolbar.
+The fraud generation module can be accesses from the Model menu or by clicking the respective icon on the toolbar.
 It loads the current model and allows the user to generate, rank, and visualize potentially fraudulent variations of it, as explained below.
 
 ##  Generation  
