@@ -10,6 +10,4 @@ e3tools is a merger between two existing projects:
  1. Sort and filter these fraud scenarios based on gain for potential fraudsters or impact for the service/product provider.
  1. Visualize the financial effects of fraud scenarios across a given range of occurrence rates.
 
-By merging these two tools, users can now in addition:
- 1. Manually construct (and analyze) _e3fraud_ models.
- 2. Edit generated _e3fraud_ models.
+By merging these two tools, users can now also [manually construct (and analyze) _e3fraud_ models](https://github.com/danionita/e3tools/wiki/Tutorial:-Modelling-and-analyzing-known-fraud-scenarios).
