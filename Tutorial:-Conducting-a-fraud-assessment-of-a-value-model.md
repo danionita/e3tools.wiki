@@ -42,12 +42,14 @@ For more details on how scenarios are sorted refer to the [in-depth description 
 
 
 ## Step 3b: Visualize and analyse fraud scenarios
-Clicking on a scenario in the list will display its _profitability chart_ as well as a _preview of its value model_. 
- - The _profitability charts_ show how the evolution of the fraud and can be used to compare fraud scenarios with each other as well as with the ideal case, constructed in Step 1. 
- - The _preview_ shows how the fraud impacts the original value model:
-* Value transfers which do not take place and are marked using dashed lines. In the highest rated fraud scenarios of the flat rate example, the “Subscription Fee” transfer does not take place.
-* Hidden transfers occurring between secondary actors, not involving the ToA and are marked using dotted lines. In the highest rated fraud scenario of thebflat-rate example, a “Revenue Share” is being paid out by Provider B to User A for each call received. 
-* Actors might collude, which means that they pool their budgets. This is represented using red highlighting.  In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
-The results can be used to quantitatively asses and compare the impact of the risk (in terms of loss for the ToA), the likelihood of the risk (in terms of gain for secondary actors) as well as the evolution of these factors across a given usage range. 
+Clicking on a scenario in the list will display its **profitability chart** as well as a **preview of its value model**. 
+ - The **profitability charts** (bottom-right) show how the evolution of the fraud and can be used to compare fraud scenarios with each other as well as with the ideal case, constructed in Step 1. 
+ - The **preview** (bottom-left) shows how the fraud impacts the original value model:
+     *_ Value transfers which do not take place_ and are marked using dashed lines. In the highest rated fraud scenarios of the flat rate example, the “Subscription Fee” transfer does not take place.
+     * _Hidden transfers _occurring between secondary actors, not involving the ToA and are marked using dotted lines. In the highest rated fraud scenario of theb flat-rate example, a “Revenue Share” is being paid out by Provider B to User A for each call received. 
+     * _colluding actors_, which act as a single actor, pooling their budgets. This is represented using red highlighting. In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
 
-Double-clicking the preview of the fraudience scenario's value model will open it in the editor. Here, the fraud value models of fraud scenarios can be customized. A value model of a fraud can also be created from scratch, by selecting the "switch to e3fraud model" in the Model menu. This is useful for analysing more complex fraud scenarios, evaluating the financial impact of mitigation or countermeasures and conducting sensitivity analyses.
+These visualizations can be used to quantitatively asses and compare the impact of the risk (in terms of loss for the ToA), the likelihood of the risk (in terms of gain for secondary actors) as well as the evolution of these factors across a given usage range. 
+
+Step 3c: Edit fraud scenarios
+Double-clicking the preview of any fraud scenario's will open it in the editor. Here, the fraud models of fraud scenarios can be customized.
