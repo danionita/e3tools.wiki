@@ -13,7 +13,7 @@ An value model consists of several basic elements:
 
 I addition, the user may attach a monetary value  to each value object and an associated occurrence rate (per contractual period) to consumer needs. Together, these numbers can be used to estimate the financial result of each actor per contractual period.
 
-## Step 1b (optional): Attach fraud annotations
+## Step 2: Attach fraud annotations
 The following fraud annotations can be optionally added to a value model (thereby transforming it into a fraud model):
      * _ Value transfers which do not take place_ can be market by right-clicking and will show as dashed lines.
      * Transfers can be marked as _Hidden_, via the right-click menu, and will appear as dotted lines.
