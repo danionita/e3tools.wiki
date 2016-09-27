@@ -15,9 +15,9 @@ I addition, the user may attach a monetary value  to each value object and an as
 
 ## Step 2: Attach fraud annotations
 The following fraud annotations can be optionally added to a value model (thereby transforming it into a fraud model):
-     * _Value transfers which do not take place_ can be market by right-clicking and will show as dashed lines.
-     * Transfers can be marked as _Hidden_, via the right-click menu, and will appear as dotted lines.
-     * Actors can be marked as _colluding_. They will then act as a single actor, pooling their budgets. This is represented using red highlighting. In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
+* _Value transfers which do not take place_ can be market by right-clicking and will show as dashed lines.
+* Transfers can be marked as _hidden_, via the right-click menu, and will appear as dotted lines.
+* Actors can be marked as _colluding_. They will then act as a single actor, pooling their budgets. This is represented using red highlighting. In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
 
 These annotations are useful for differentiating between the expected (ideal) case and the fraudulent case.
 
