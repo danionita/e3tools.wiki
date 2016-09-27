@@ -46,7 +46,7 @@ For more details on how scenarios are sorted refer to the [in-depth description 
 Clicking on a scenario in the list will display its **profitability chart** as well as a **preview of its value model**. 
  - The **profitability charts** (bottom-right) show how the evolution of the fraud and can be used to compare fraud scenarios with each other as well as with the ideal case, constructed in Step 1. 
  - The **preview** (bottom-left) shows how the fraud impacts the original value model:
-     *_ Value transfers which do not take place_ and are marked using dashed lines. In the highest rated fraud scenarios of the flat rate example, the “Subscription Fee” transfer does not take place.
+     * _Value transfers which do not take place_ and are marked using dashed lines. In the highest rated fraud scenarios of the flat rate example, the “Subscription Fee” transfer does not take place.
      * _Hidden transfers_ occurring between secondary actors, not involving the ToA and are marked using dotted lines. In the highest rated fraud scenario of theb flat-rate example, a “Revenue Share” is being paid out by Provider B to User A for each call received. 
      * _colluding actors_, which act as a single actor, pooling their budgets. This is represented using red highlighting. In the top rated fraud scenario of the flat-rate example, User A and User B are colluding. 
 
