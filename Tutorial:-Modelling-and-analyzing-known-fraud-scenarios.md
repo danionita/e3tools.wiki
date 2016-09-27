@@ -11,7 +11,7 @@ An value model consists of several basic elements:
 * **Dependency paths** are chains of economic transactions. In the flat rate example, there are two dependency paths: one for the subscription and one for the calling. Dependency paths do not represent processes. They merely indicate that in the contract period, a consumer need triggers a certain combination of economic transactions, without saying when or how these transactions are performed. This is sufficient for doing profitability computations. 
 * **Consumer needs** trigger a chain of economic transactions. In the flat-rate example, “purchase” and “Call” are such needs. 
 
-I addition, the user may attach a monetary value  to each value object and an associated occurrence rate (per contractual period) to consumer needs. Together, these numbers can be used to estimate the financial result of each actor per contractual period.
+Monetary values should also be attached to relevant value object and an occurrence rate (per contractual period) should be attached to consumer needs, by right-clicking and editing the respective property. Together, these numbers will be used to estimate the financial result of each actor per contractual period.
 
 ## Step 2: Attach fraud annotations
 The following fraud annotations can be optionally added to a value model (thereby transforming it into a fraud model):
