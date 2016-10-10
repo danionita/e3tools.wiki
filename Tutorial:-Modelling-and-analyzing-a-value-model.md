@@ -3,7 +3,7 @@ The tool contains several examples of e3value models. In this tutorial,  we will
 A simple value model of a flat-rate telephony contract can be found under the "Examples" menu.
 
 ## Step 1: Construct a value model
-An _e3value_ model represents how actors exchange commercial services in an ideal world during a period of time called the contract period. For example, the "flat-rate" example model may represent the way actors exchange services during a period of one month. An _e3value_ model assumes that all actors trust each other and all transactions occur as specified. It consists of several basic elements: 
+An _e3value_ model represents how actors exchange value  (in terms of services, products, money, etc.) in an ideal world during a period of time called the contract period. For example, the "flat-rate" example model may represent the way actors exchange services during a period of one month. An _e3value_ model assumes that all actors trust each other and all transactions occur as specified. It consists of several basic elements: 
 * **Actors** are profit-loss responsible entities, such as organizations, customers and intermediaries. In the "flat-rate" example, “Provider A”, “Provider B”, “User A” and “User B” are actors.
 * **Value objects** are things of economic value, such as money, services, products, knowledge or experiences. In the flat-rate example, “Subscription for one month”, “Subscription fee”, ‘’IMSI”3, “Call”, “Interconnection fee”, “Interconnection”‘ are all value objects. 
 * **Value transfers** are transfers of value objects, such as a payment or the delivery of a service. In the flaat-rate example, all the lines between two actors are value transfers. 
