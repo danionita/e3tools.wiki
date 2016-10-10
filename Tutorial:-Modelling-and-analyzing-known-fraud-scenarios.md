@@ -1,17 +1,10 @@
 This is useful for analysing more complex fraud scenarios, evaluating the financial impact of mitigation or countermeasures and conducting sensitivity analyses.
 
-## Step 1: Create a new value model
-An value model represents how actors exchange commercial services during a period of time called the contract period. 
 
-An value model consists of several basic elements: 
-* **Actors** are profit-loss responsible entities, such as organizations, customers and intermediaries. In the "flat-rate" example, “Provider A”, “Provider B”, “User A” and “User B” are actors.
-* **Value objects** are things of economic value, such as money, services, products, knowledge or experiences. In the flat-rate example, “Subscription for one month”, “Subscription fee”, ‘’IMSI”3, “Call”, “Interconnection fee”, “Interconnection”‘ are all value objects. 
-* **Value transfers** are transfers of value objects, such as a payment or the delivery of a service. In the flaat-rate example, all the lines between two actors are value transfers. 
-* **Economic transactions** are transactional groups of two or more (reciprocal) value transfers. In the flat-rate example, there are several such groups. E.g. “Subsscription fee” in exchange for “Subscription for one month” and “IMSI” in exchange for “Call”. Transactionality here means atomicity: if one transfer in a transaction occurs, all of them occur. In the subsequent e3fraud assessment  (Step 2), transactionality may be broken, because one actor may not deliver the value that is expected of it. In e3value , however, transactionality is maintained 
-* **Dependency paths** are chains of economic transactions. In the flat rate example, there are two dependency paths: one for the subscription and one for the calling. Dependency paths do not represent processes. They merely indicate that in the contract period, a consumer need triggers a certain combination of economic transactions, without saying when or how these transactions are performed. This is sufficient for doing profitability computations. 
-* **Consumer needs** trigger a chain of economic transactions. In the flat-rate example, “purchase” and “Call” are such needs. 
+## Step 1: Create an e3value model
+Fraud assessment requires a value model of the networked business model being assessed. Please refer to [tutorial on constructing value models](https://github.com/danionita/e3tools/wiki/Tutorial:-Conducting-a-fraud-assessment-of-a-value-model) for a brief introduction to the main concepts and basic model editor functionality.
 
-Monetary values should also be attached to relevant value object and an occurrence rate (per contractual period) should be attached to consumer needs, by right-clicking and editing the respective property. Together, these numbers will be used to estimate the financial result of each actor per contractual period.
+Profitability and net present value analyses can be ran on an e3value model (both available in the Tools menu). After the business model is fully understood, the next step is assess the risk(s) that not all actors behave as expected.
 
 ## Step 2: Attach fraud annotations
 The following fraud annotations can be optionally added to a value model (thereby transforming it into a fraud model):
