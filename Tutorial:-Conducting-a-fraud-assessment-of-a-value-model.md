@@ -7,7 +7,7 @@ Fraud assessment requires a value model of the networked business model being as
 
 Profitability and net present value analyses can be ran on an e3value model (both available in the Tools menu). After the business model is fully understood, the next step is assess the risk(s) that not all actors behave as expected.
 
-Step 2: Generate and compare fraud scenarios
+## Step 2: Generate and compare fraud scenarios
 Clicking the "Fraud Generation" button in the Tools menu will open up a new window and automatically load the current model as a basis for fraud assessment. The fraud assessment module is able to generate potential fraud scenarios based on this model and some fraud generation settings:
 * The main actor represents the actor in the model whose point of view we are taking (I. E. The only trusted actor), also called the Target of Assessment or ToA. Selecting the main actor is needed to define the concept of hidden transactions, introduced below, and to assist with ranking the possible fraud models according to the potential loss for the ToA (further described in Section 2.3). In Figure 2, “Provider A” is the ToA.
 * A need to be parameterized.  This is the need whose occurence range will be used on the x-axis of the profitability charts. Furthermore, the average gain or loss across this range is used as the basis for sorting on gain or loss.
