@@ -14,6 +14,10 @@ Most elements have several attributes visible and editable via their properties 
 
 ## Step 1: Construct a value model
 To build a value model:
+
+1. 121
+1. 3123213
+
 1. first drag-and-drop the relevant _actors and market segments_ involved in the networked business model to be analyzed from the palette on the left and name them accordingly;
 1. then, drag-and-drop value interfaces to the edges of the actors and market segments and use the incoming/outgoing ports of these interfaces to define inter-actor _value transfers_. Additional ports can be added to each value interface;
 1. add start and end stimuli and connect these to value interfaces. You may also chain transactions by connecting value interfaces to each other (only inside the same actor).
