@@ -15,7 +15,7 @@ Most elements have several **attributes** accessible via their properties window
 * e3{#objectId.attributename} -> legacy external (by uid)
 * e3{'objectName'.attributename} -> new external (by name)
 * e3{ElementType('name').attributename} -> old external (by name)
-![Attribute expression example](https://surfdrive.surf.nl/files/index.php/s/KWbtkaGaantVTpp)
+![Attribute expression example](https://github.com/danionita/e3tools/blob/master/formula_example.JPG?raw=true)
 
 ## Step 1: Construct a value model
 To build a value model,
