@@ -10,15 +10,15 @@ An _e3value_ model represents how actors exchange value  (such as services, prod
 * **Dependency paths** are chains of economic transactions. In the flat rate example, there are two dependency paths: one for the subscription and one for the calling. Dependency paths do not represent processes. They merely indicate that in the contract period, a consumer need triggers a certain combination of economic transactions, without saying when or how these transactions are performed.
 * **Start stimuli** trigger a chain of economic transactions. Each start stimuli has an associated occurrence rate, which can be edited via its context menu. In the flat-rate example, “Purchase” and “Call” are such needs. 
 
-Most elements have several attributes visible and editable via their properties window, which can be opened by right-clicking individual elements.
+Most elements have several **attributes** accessible via their properties window, which can be opened by right-clicking individual elements.
 
 ## Step 1: Construct a value model
 To build a value model,
 
 1. first drag-and-drop the relevant _actors and market segments_ involved in the networked business model to be analyzed from the palette on the left and name them accordingly;
 1. then, drag-and-drop value interfaces to the edges of the actors and market segments and use the incoming/outgoing ports of these interfaces to define inter-actor _value transfers_. Additional ports can be added to each value interface;
-1. add start and end stimuli and connect these to value interfaces. You may also chain transactions by connecting value interfaces to each other (only inside the same actor).
-1. finally, instantiate the valuation attributes of value transfers (or their individual end-ports if each actor values the object differently) and occurrences attribute of start stimuli.
+1. add _start and end stimuli_ and connect these to value interfaces. You may also chain transactions by connecting value interfaces to each other (only inside the same actor).
+1. finally, instantiate the _valuation attribute_s of value transfers (or their individual end-ports if each actor values the object differently) and _occurrences attribute_ of start stimuli. 
 
 ## Step 2: Run a profitability analysis
 By running a Profitability analysis (from the Tools tab), one can visualize profitability of model across a given occurrence range of a selected need for each actor.
