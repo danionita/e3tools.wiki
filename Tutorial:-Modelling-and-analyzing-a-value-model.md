@@ -2,7 +2,7 @@ The tool contains several examples of e3value models. In this tutorial,  we will
 
 A simple value model of a flat-rate telephony contract can be found under the "Examples" menu.
 
-## Step 1: Construct a value model
+## Introduction: What is a value model
 An _e3value_ model represents how actors exchange value  (such as services, products or money) in an ideal world during a period of time called the contract period. For instance, the "flat-rate" example model represents the provision and payment of a fixed-price mobile telephony service during a period of one month. An _e3value_ model assumes that all actors trust each other and all transactions occur as specified. The most important elements are: 
 * **Actors** are profit-loss responsible entities, such as organizations, customers and intermediaries. A **Market segment** is used to represent a group of similar actors (such as a pool of users). In the "flat-rate" example, “Provider A”, “Provider B”, “User A” and “User B” are actors.
 * **Value transfers** are transfers of value objects, such as a payment or the delivery of a service. In the flat-rate example, all the lines between two actors are value transfers. Each transfer has an associated valuation, which can be edited via its context menu. 
@@ -12,7 +12,8 @@ An _e3value_ model represents how actors exchange value  (such as services, prod
 
 Most elements have several attributes visible and editable via their properties window, which can be opened by right-clicking individual elements.
 
-To build a value model,
+## Step 1: Construct a value model
+To build a value model:
 1. first drag-and-drop the relevant _actors and market segments_ involved in the networked business model to be analyzed from the palette on the left and name them accordingly;
 1. then, drag-and-drop value interfaces to the edges of the actors and market segments and use the incoming/outgoing ports of these interfaces to define inter-actor _value transfers_. Additional ports can be added to each value interface;
 1. add start and end stimuli and connect these to value interfaces. You may also chain transactions by connecting value interfaces to each other (only inside the same actor).
