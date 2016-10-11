@@ -10,7 +10,7 @@ An _e3value_ model represents how actors exchange value  (such as services, prod
 * **Dependency paths** are chains of economic transactions. In the flat rate example, there are two dependency paths: one for the subscription and one for the calling. Dependency paths do not represent processes. They merely indicate that in the contract period, a consumer need triggers a certain combination of economic transactions, without saying when or how these transactions are performed.
 * **Start stimuli** trigger a chain of economic transactions. Each start stimuli has an associated occurrence rate, which can be edited via its context menu. In the flat-rate example, “Purchase” and “Call” are such needs. 
 
-### Attributes and expressions
+
 <a name="expressions"></a>### Attributes and expressions
 Most elements have several **attributes** accessible via their properties window, which can be opened by right-clicking individual elements. An attributes may take a numerical value (e.g. OCCURRENCES = 2), but can also be defined using logical Excel-like expression containing references to other attributes, either local or belonging to other objects in the model. References can be of four types:
 * e3{attributename} -> legacy local
