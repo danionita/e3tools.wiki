@@ -1,6 +1,7 @@
 The tool contains several examples of e3value models. In this tutorial,  we will use the flat-rate service provision as a running example. A flat rate, also referred to as a flat fee or a linear rate, is a pricing structure that charges a single fixed fee for a service, regardless of usage (https://en.wikipedia.org/wiki/Flat_rate).
 
-A simple value model of a flat-rate telephony contract can be found under the "Examples" menu.
+A simple value model of a flat-rate telephony contract can be found under the "Examples" menu and is also shown in the screenshot below.
+![Simple value model of a flat-rate](https://github.com/danionita/e3tools/blob/master/flat-rate_Example.JPG)
 
 ## Introduction: What is a value model
 An _e3value_ model represents how actors exchange value  (such as services, products or money) in an ideal world during a period of time called the contract period. For instance, the "flat-rate" example model represents the provision and payment of a fixed-price mobile telephony service during a period of one month. An _e3value_ model assumes that all actors trust each other and all transactions occur as specified. The most important elements are: 
@@ -29,4 +30,4 @@ To build a value model,
 1. finally, instantiate the _valuation attribute_ of value transfers (or their individual end-ports if each actor values the object differently) and _occurrences attribute_ of start stimuli. 
 
 ## Step 2: Run a profitability analysis
-By running a Profitability analysis (from the Tools tab), one can visualize profitability of model across a given occurrence range of a selected need for each actor.
+By running a Profitability analysis (from the Tools tab), one can visualize the profitability of of the model for each actor across a given occurrence range of a selected need.
