@@ -15,10 +15,10 @@ An _e3value_ model represents how actors exchange value  (such as services, prod
 <a name="expressions"></a>
 ### Attributes and expressions
 Most elements have several **attributes** accessible via their properties window, which can be opened by right-clicking individual elements. An attributes may take a numerical value (e.g. OCCURRENCES = 2), but can also be defined using logical Excel-like expression containing references to other attributes, either local or belonging to other objects in the model. References can be of four types:
-* e3{attributename} -> legacy local
-* e3{#objectId.attributename} -> legacy external (by uid)
-* e3{'objectName'.attributename} -> new external (by name)
-* e3{ElementType('name').attributename} -> old external (by name)
+* e3{attributename} -> refers to a attribute of the same object
+* e3{#objectId.attributename} -> refers to an attribute of some other object identified by ID
+* e3{'objectName'.attributename} ->  refers to an attribute of some other object identified by name
+* e3{ElementType('name').attributename} ->  refers to an attribute of some other object identified by type+name
 ![Attribute expression example](https://github.com/danionita/e3tools/blob/master/formula_example.JPG?raw=true)
 
 ## Step 1: Construct a value model
