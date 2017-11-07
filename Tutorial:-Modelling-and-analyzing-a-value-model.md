@@ -19,6 +19,7 @@ Most elements have several **attributes** accessible via their properties window
 * e3{#objectId.attributename} -> refers to an attribute of some other object identified by ID
 * e3{'objectName'.attributename} ->  refers to an attribute of some other object identified by name
 * e3{ElementType('name').attributename} ->  refers to an attribute of some other object identified by type+name
+
 ![Attribute expression example](https://github.com/danionita/e3tools/blob/master/formula_example.JPG?raw=true)
 
 ## Step 1: Construct a value model
@@ -31,6 +32,9 @@ To build a value model,
 
 ## Step 2: Run analyses
 A _profitability analysis_ computes the financial result of every actor in the model.
-A sensitivity analysis generates a projection of profitability across a given occurrence range of a selected need or across a range of market segment sizes.
-A net value flow analysis generates a spreadsheet detailing the revenues and costs of each actor.
-A fraud assessment generates possible fraud scenarios and ranks them based on impact.
+
+A _sensitivity analysis_ generates a projection of profitability across a given occurrence range of a selected need or across a range of market segment sizes.
+
+A _net value flow analysis_ generates a spreadsheet detailing the revenues and costs of each actor.
+
+A _fraud assessment_ generates possible fraud scenarios and ranks them based on impact.
