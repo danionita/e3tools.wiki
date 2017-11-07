@@ -25,9 +25,12 @@ Most elements have several **attributes** accessible via their properties window
 To build a value model,
 
 1. first drag-and-drop the relevant _actors and market segments_ involved in the networked business model to be analyzed from the palette on the left and name them accordingly;
-1. then, drag-and-drop value interfaces to the edges of the actors and market segments and use the incoming/outgoing ports of these interfaces to define inter-actor _value transfers_. Additional ports can be added to each value interface;
-1. add _start and end stimuli_ and connect these to value interfaces. You may also chain transactions by connecting value interfaces to each other (only inside the same actor).
-1. finally, instantiate the _valuation attribute_ of value transfers (or their individual end-ports if each actor values the object differently) and _occurrences attribute_ of start stimuli. 
+1. then, drag-and-drop value interfaces to the edges of the actors and market segments and connect the incoming/outgoing ports of these interfaces to define inter-actor _value transfers_. Additional ports can be added to each value interface;
+1. add _start and end stimuli_ and connect these to value interfaces using dependency paths. You may also use dependency paths to chain transactions by connecting value interfaces to each other (only inside the same actor).
+1. finally, assign values to the _valuation attribute_ of value transfers (or their individual end-ports if each actor values the object differently) and _occurrences attribute_ of start stimuli. 
 
-## Step 2: Run a profitability analysis
-By running a Profitability analysis (from the Tools tab), one can visualize the profitability of of the model for each actor across a given occurrence range of a selected need.
+## Step 2: Run analyses
+A _profitability analysis_ computes the financial result of every actor in the model.
+A sensitivity analysis generates a projection of profitability across a given occurrence range of a selected need or across a range of market segment sizes.
+A net value flow analysis generates a spreadsheet detailing the revenues and costs of each actor.
+A fraud assessment generates possible fraud scenarios and ranks them based on impact.
