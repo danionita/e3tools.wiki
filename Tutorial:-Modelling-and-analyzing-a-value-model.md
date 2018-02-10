@@ -1,7 +1,7 @@
 The tool contains several examples of e3value models. In this tutorial,  we will use the flat-rate service provision as a running example. A flat rate, also referred to as a flat fee or a linear rate, is a pricing structure that charges a single fixed fee for a service, regardless of usage (https://en.wikipedia.org/wiki/Flat_rate).
 
 A simple value model of a flat-rate telephony contract can be found under the "Examples" menu and is also shown in the screenshot below.
-![Simple value model of a flat-rate](https://github.com/danionita/e3tools/blob/master/flat-rate_Example.jpg)
+![e3value model of a flat-rate subscription](https://github.com/danionita/e3tools/blob/master/flat-rate_Example.jpg.JPG)
 
 ## Introduction: What is a value model
 An _e3value_ model represents how actors exchange value  (such as services, products or money) in an ideal world during a period of time called the contract period. For instance, the "flat-rate" example model represents the provision and payment of a fixed-price mobile telephony service during a period of one month. An _e3value_ model assumes that all actors trust each other and all transactions occur as specified. The most important elements are: 
